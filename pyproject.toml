@@ -1,0 +1,16 @@
+[project]
+name = "ai-dev-lab"
+version = "0.1.0"
+description = "A learning lab for AI application development"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=3.65.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
